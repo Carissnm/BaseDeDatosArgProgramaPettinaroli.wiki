@@ -1,0 +1,1 @@
+Agrego el Diagrama de la base de datos diseñada para la elaboración de este Portfolio. Creé por un lado relaciones uno a muchos desde la entidad Persona al resto de las entidades, y de muchos a uno del resto de las entidades a la entidad Persona. Por otro lado relacioné Usuario con Rol para la parte del login y las autorizaciones. ![](https://ibb.co/tCtJZ4k) 
